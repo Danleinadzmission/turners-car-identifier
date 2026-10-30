@@ -1,0 +1,145 @@
+:root {
+  --blue: #1f73d1;
+  --red: #c1122f;
+  --grey: #9a9a9a;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: Lato, Arial, sans-serif;
+  color: #111;
+  background: #fff;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 40px;
+  border-top: 3px solid #333;
+}
+.nav {
+  font-family: Lato, Arial, sans-serif;
+  font-weight: 700;
+}
+.logo {
+  font-size: 30px;
+  font-weight: 700;
+  color: var(--blue);
+}
+.logo span {
+  color: var(--grey);
+}
+.logo b {
+  color: var(--red);
+}
+nav a {
+  color: var(--blue);
+  text-decoration: none;
+  text-transform: uppercase;
+  font-family: Lato, Arial, sans-serif;
+  font-weight: 700;
+}
+nav em {
+  margin: 0 6px;
+}
+.band {
+  background: var(--blue);
+  height: 48px;
+}
+
+.main {
+  display: flex;
+  gap: 32px;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 64px 16px;
+}
+.panel {
+  width: 368px;
+  height: 256px;
+  border: 2px solid var(--blue);
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.18);
+  padding: 14px;
+  overflow: hidden;
+}
+.panel h2 {
+  font-size: 17px;
+  font-weight: 700;
+  margin: 0;
+  text-align: center;
+  font-family: Lato, Arial, sans-serif;
+  color: white;
+  background: var(--blue);
+  padding: 4px;
+  border: #1f73d1 solid 1px;
+  border-radius: 6px;
+}
+
+.file-input {
+  margin-left: 40px;
+}
+.preview {
+  display: block;
+  max-width: 100%;
+  max-height: 190px;
+  margin: 12px auto 0;
+  border-radius: 6px;
+}
+
+.result {
+  margin-top: 28px;
+  text-align: center;
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--blue);
+}
+.result.muted {
+  font-size: 16px;
+  font-weight: 400;
+  color: #555;
+}
+.result.error {
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--red);
+}
+.confidence {
+  text-align: center;
+  color: #555;
+  margin-top: 8px;
+}
+
+:focus-visible {
+  outline: 3px solid #f2a900;
+  outline-offset: 2px;
+}
+
+.file-input {
+  margin: 0 0 0 40px;
+  font-family: Lato, Arial, sans-serif;
+  font-size: 15px;
+  color: #444; /* the "No file chosen" text */
+}
+
+.file-input::file-selector-button {
+  font-family: Lato, Arial, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: #fff;
+  background: var(--blue);
+  border: 2px solid var(--blue); /* change this for a different border */
+  border-radius: 6px;
+  padding: 8px 18px;
+  margin-right: 12px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.file-input::file-selector-button:hover {
+  background: #fff;
+  color: var(--blue);
+}
