@@ -62,7 +62,6 @@ Vite forwards `/predict` requests to the back end on port 3000.
 
 Open http://localhost:5173, choose a photo of a vehicle, and the predicted type and confidence appear in the right-hand panel.
 
-![Screenshot of the car identifier](docs/screenshot.png)
 <!-- TODO: add a screenshot at docs/screenshot.png -->
 
 ## My role
